@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost http://127.0.0.1:5173 ws://127.0.0.1:5173 https://fastly.jsdelivr.net https://gcore.jsdelivr.net https://testingcf.jsdelivr.net https://cdn.jsdelivr.net https://raw.githubusercontent.com https://timor.tech"
+    />
+    <meta name="theme-color" content="#006A60" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>排产计算器</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-splash">
+        <div class="boot-splash__mark">
+          <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+            <rect x="4" y="4" width="40" height="40" rx="12" fill="#006A60" />
+            <path d="M14 18h20M14 24h12M14 30h16" stroke="#9CF2E4" stroke-width="3" stroke-linecap="round" />
+            <circle cx="33" cy="30" r="4" fill="#FFDEA6" />
+          </svg>
+        </div>
+        <div class="boot-splash__title">排产计算器</div>
+        <div class="boot-splash__hint">正在加载本机排产数据…</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
